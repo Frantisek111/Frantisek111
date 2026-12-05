@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Frantisek111
 - 👀 I’m interested in Programming
 - 🌱 I’m currently learning on PORG Ostrava
-- 📫 How to reach me YouTube - @bajgar2089, Minecraft - Frantisek1
+- 📫 How to reach me Instagram - @bajgar2089
 - 😄 Pronouns: Good at tennis
 - ⚡ Fun fact: I'm playing tennis 7 years
 
